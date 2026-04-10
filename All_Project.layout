@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Debug" />
+	<File name="main.cpp" open="1" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="13440" topLine="99" />
+		</Cursor>
+		<Folding>
+			<Collapse line="35" />
+			<Collapse line="43" />
+			<Collapse line="55" />
+			<Collapse line="76" />
+			<Collapse line="97" />
+			<Collapse line="111" />
+			<Collapse line="140" />
+			<Collapse line="364" />
+			<Collapse line="877" />
+			<Collapse line="910" />
+			<Collapse line="925" />
+			<Collapse line="935" />
+			<Collapse line="946" />
+			<Collapse line="1020" />
+			<Collapse line="1043" />
+			<Collapse line="1061" />
+			<Collapse line="1072" />
+			<Collapse line="1227" />
+			<Collapse line="1240" />
+			<Collapse line="1332" />
+			<Collapse line="1345" />
+			<Collapse line="1377" />
+			<Collapse line="1387" />
+			<Collapse line="1420" />
+			<Collapse line="1430" />
+			<Collapse line="1474" />
+			<Collapse line="1481" />
+			<Collapse line="1488" />
+			<Collapse line="1498" />
+			<Collapse line="1522" />
+			<Collapse line="1547" />
+			<Collapse line="1567" />
+			<Collapse line="1587" />
+			<Collapse line="1594" />
+			<Collapse line="1601" />
+			<Collapse line="1608" />
+			<Collapse line="1615" />
+			<Collapse line="1629" />
+			<Collapse line="1636" />
+			<Collapse line="1643" />
+			<Collapse line="1661" />
+			<Collapse line="1679" />
+			<Collapse line="1686" />
+			<Collapse line="1773" />
+			<Collapse line="1823" />
+			<Collapse line="1830" />
+			<Collapse line="1837" />
+			<Collapse line="1851" />
+			<Collapse line="1858" />
+			<Collapse line="1865" />
+			<Collapse line="1875" />
+			<Collapse line="1962" />
+			<Collapse line="2013" />
+			<Collapse line="2020" />
+			<Collapse line="2027" />
+			<Collapse line="2034" />
+			<Collapse line="2041" />
+			<Collapse line="2048" />
+			<Collapse line="2055" />
+			<Collapse line="2061" />
+			<Collapse line="2068" />
+			<Collapse line="2214" />
+			<Collapse line="2359" />
+			<Collapse line="2438" />
+			<Collapse line="2447" />
+			<Collapse line="2525" />
+			<Collapse line="2534" />
+			<Collapse line="2544" />
+			<Collapse line="2555" />
+			<Collapse line="2575" />
+			<Collapse line="2586" />
+			<Collapse line="2631" />
+			<Collapse line="2687" />
+			<Collapse line="2689" />
+			<Collapse line="2696" />
+			<Collapse line="2703" />
+			<Collapse line="2715" />
+			<Collapse line="2723" />
+			<Collapse line="2788" />
+			<Collapse line="2800" />
+			<Collapse line="2807" />
+			<Collapse line="2816" />
+			<Collapse line="2897" />
+			<Collapse line="2903" />
+			<Collapse line="2912" />
+			<Collapse line="2925" />
+			<Collapse line="2932" />
+			<Collapse line="2940" />
+			<Collapse line="2979" />
+			<Collapse line="3022" />
+			<Collapse line="3036" />
+			<Collapse line="3062" />
+			<Collapse line="3100" />
+			<Collapse line="3114" />
+			<Collapse line="3129" />
+			<Collapse line="3149" />
+			<Collapse line="3154" />
+			<Collapse line="3159" />
+			<Collapse line="3170" />
+			<Collapse line="3252" />
+			<Collapse line="3258" />
+			<Collapse line="3295" />
+			<Collapse line="3307" />
+		</Folding>
+	</File>
+</CodeBlocks_layout_file>
